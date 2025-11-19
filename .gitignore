@@ -87,3 +87,10 @@ wheels/
 .installed.cfg
 *.egg
 MANIFEST
+
+# Virtual environments and test artifacts
+venv/
+venv_test/
+.pytest_cache/
+.coverage
+htmlcov/
