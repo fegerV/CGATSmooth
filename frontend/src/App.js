@@ -7,7 +7,8 @@ import CurveVisualization from './components/CurveVisualization';
 import DataTable from './components/DataTable';
 import DownloadSection from './components/DownloadSection';
 import LanguageSelector from './components/LanguageSelector';
-import { FileText, Settings, BarChart3, Download, AlertCircle } from 'lucide-react';
+import AboutPage from './components/AboutPage';
+import { FileText, AlertCircle, Sparkles, ShieldCheck, LineChart, Download } from 'lucide-react';
 
 const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:8000';
 
@@ -22,6 +23,20 @@ function App() {
   const [error, setError] = useState(null);
   const [downloadUrl, setDownloadUrl] = useState(null);
   const [filename, setFilename] = useState(null);
+  const [showAbout, setShowAbout] = useState(false);
+
+  const heroHighlights = [
+    { icon: Sparkles, key: 'hero.highlights.algorithm' },
+    { icon: ShieldCheck, key: 'hero.highlights.quality' },
+    { icon: LineChart, key: 'hero.highlights.analysis' },
+    { icon: Download, key: 'hero.highlights.delivery' }
+  ];
+
+  const heroMetrics = [
+    { value: '250+', labelKey: 'hero.metrics.curves.label', descriptionKey: 'hero.metrics.curves.description' },
+    { value: '0.5s', labelKey: 'hero.metrics.speed.label', descriptionKey: 'hero.metrics.speed.description' },
+    { value: '2', labelKey: 'hero.metrics.formats.label', descriptionKey: 'hero.metrics.formats.description' }
+  ];
 
   const handleFileUpload = async (file) => {
     setLoading(true);
@@ -85,6 +100,13 @@ function App() {
     setFilename(null);
   };
 
+  const scrollToUpload = () => {
+    const uploadSection = document.getElementById('upload-section');
+    if (uploadSection) {
+      uploadSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Header */}
@@ -100,12 +122,18 @@ function App() {
             </div>
             <div className="flex items-center space-x-4">
               <LanguageSelector />
+              <button
+                onClick={() => setShowAbout(true)}
+                className="text-sm font-semibold text-blue-600 hover:text-blue-800"
+              >
+                {t('about.title')}
+              </button>
               {sessionId && (
                 <button
                   onClick={resetApp}
                   className="text-sm text-gray-600 hover:text-gray-900 underline"
                 >
-                  Reset
+                  {t('actions.reset')}
                 </button>
               )}
             </div>
@@ -113,8 +141,82 @@ function App() {
         </div>
       </header>
 
+      {/* Hero Section */}
+      <section className="bg-gradient-to-r from-blue-700 via-blue-600 to-indigo-700">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div className="grid gap-10 lg:grid-cols-2 items-center">
+            <div>
+              <p className="uppercase text-sm tracking-widest text-blue-100 mb-3">
+                {t('hero.eyebrow')}
+              </p>
+              <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
+                {t('hero.title')}
+              </h2>
+              <p className="text-lg text-blue-100 leading-relaxed mb-6">
+                {t('hero.description')}
+              </p>
+              <div className="flex flex-wrap gap-4">
+                <button
+                  onClick={scrollToUpload}
+                  className="bg-white text-blue-700 font-semibold px-6 py-3 rounded-md shadow hover:bg-blue-50 transition"
+                >
+                  {t('hero.ctaPrimary')}
+                </button>
+                <button
+                  onClick={() => setShowAbout(true)}
+                  className="border border-white text-white font-semibold px-6 py-3 rounded-md hover:bg-white/10 transition"
+                >
+                  {t('hero.ctaSecondary')}
+                </button>
+              </div>
+              <div className="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                {heroMetrics.map((metric, index) => (
+                  <div key={index} className="bg-white/10 p-4 rounded-lg border border-white/20">
+                    <p className="text-3xl font-bold text-white">{metric.value}</p>
+                    <p className="text-sm uppercase tracking-wide text-blue-100">
+                      {t(metric.labelKey)}
+                    </p>
+                    <p className="text-sm text-blue-100 mt-2">
+                      {t(metric.descriptionKey)}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="bg-white/10 border border-white/20 rounded-2xl p-6 backdrop-blur">
+              <h3 className="text-2xl font-semibold text-white mb-6">
+                {t('hero.highlights.title')}
+              </h3>
+              <div className="space-y-4">
+                {heroHighlights.map((item, index) => {
+                  const Icon = item.icon;
+                  return (
+                    <div
+                      key={index}
+                      className="flex items-start bg-white/5 rounded-xl p-4 hover:bg-white/10 transition"
+                    >
+                      <div className="p-3 bg-white/10 rounded-lg mr-4">
+                        <Icon className="w-6 h-6 text-white" />
+                      </div>
+                      <div>
+                        <p className="text-lg font-semibold text-white">
+                          {t(`${item.key}.title`)}
+                        </p>
+                        <p className="text-sm text-blue-100">
+                          {t(`${item.key}.description`)}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Main Content */}
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         {error && (
           <div className="bg-red-50 border border-red-200 rounded-md p-4 mb-6 flex items-center">
             <AlertCircle className="w-5 h-5 text-red-600 mr-2" />
@@ -122,11 +224,8 @@ function App() {
           </div>
         )}
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
-          {/* File Upload */}
+        <section id="upload-section" className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
           <FileUpload onFileUpload={handleFileUpload} loading={loading} />
-          
-          {/* Smoothing Controls */}
           {originalData && (
             <SmoothingControls
               smoothness={smoothness}
@@ -135,35 +234,34 @@ function App() {
               loading={loading}
             />
           )}
-        </div>
+        </section>
 
-        {/* Visualization */}
         {(originalData || smoothedData) && (
-          <div className="mb-8">
+          <section className="mb-10">
             <CurveVisualization 
               originalData={originalData} 
               smoothedData={smoothedData} 
             />
-          </div>
+          </section>
         )}
 
-        {/* Data Table */}
         {originalData && smoothedData && (
-          <div className="mb-8">
+          <section className="mb-10">
             <DataTable 
               originalData={originalData} 
               smoothedData={smoothedData} 
             />
-          </div>
+          </section>
         )}
 
-        {/* Download Section */}
         {downloadUrl && (
-          <DownloadSection 
-            sessionId={sessionId}
-            filename={filename}
-            downloadUrl={downloadUrl}
-          />
+          <section>
+            <DownloadSection 
+              sessionId={sessionId}
+              filename={filename}
+              downloadUrl={downloadUrl}
+            />
+          </section>
         )}
       </main>
 
@@ -175,6 +273,8 @@ function App() {
           </p>
         </div>
       </footer>
+
+      {showAbout && <AboutPage onClose={() => setShowAbout(false)} />}
     </div>
   );
 }

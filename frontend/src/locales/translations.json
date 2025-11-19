@@ -2,6 +2,49 @@
   "en": {
     "title": "CGATS Curve Smoother",
     "subtitle": "Professional curve smoothing for plotter color profile linearization",
+    "actions": {
+      "reset": "Reset"
+    },
+    "hero": {
+      "eyebrow": "Professional Color Management Solution",
+      "title": "Perfect Your Color Curves",
+      "description": "Professional-grade CGATS curve smoothing for RIP systems. Eliminate measurement noise, optimize gradients, and achieve exceptional print quality with our advanced smoothing algorithms.",
+      "ctaPrimary": "Get Started Now",
+      "ctaSecondary": "Learn More",
+      "highlights": {
+        "title": "Why Choose Our Solution?",
+        "algorithm": {
+          "title": "Advanced Algorithms",
+          "description": "Intelligent smoothing that preserves curve integrity"
+        },
+        "quality": {
+          "title": "Professional Quality",
+          "description": "Industry-standard results comparable to Curve 3"
+        },
+        "analysis": {
+          "title": "Real-time Analysis",
+          "description": "Instant visualization of curve improvements"
+        },
+        "delivery": {
+          "title": "Fast Delivery",
+          "description": "Download optimized files in seconds"
+        }
+      },
+      "metrics": {
+        "curves": {
+          "label": "Data Points",
+          "description": "Per CGATS file"
+        },
+        "speed": {
+          "label": "Processing",
+          "description": "Lightning fast"
+        },
+        "formats": {
+          "label": "Formats",
+          "description": ".txt & .cgats"
+        }
+      }
+    },
     "uploadSection": {
       "title": "Upload CGATS File",
       "description": "Select a CGATS file exported from Onyx Graphics",
@@ -48,11 +91,109 @@
       "uploaded": "File uploaded successfully",
       "processed": "File processed successfully",
       "smoothed": "Smoothing applied successfully"
+    },
+    "about": {
+      "title": "About",
+      "description": {
+        "title": "What is CGATS Curve Smoother?",
+        "text1": "CGATS Curve Smoother is a professional-grade web application designed for color management specialists working with plotter color profile linearization. It processes CGATS (Committee for Graphic Arts Technologies Standards) files exported from Onyx Graphics and other RIP software, applying sophisticated smoothing algorithms to optimize color curves.",
+        "text2": "The application eliminates measurement noise and anomalies in color curves while preserving the overall curve characteristics. This results in smoother gradients and more accurate color reproduction, similar to professional tools like Curve 3."
+      },
+      "features": {
+        "title": "Key Features",
+        "parsing": {
+          "title": "CGATS File Parsing",
+          "description": "Advanced parser supporting .txt and .cgats formats with full CMYK color space support"
+        },
+        "smoothing": {
+          "title": "Smart Smoothing",
+          "description": "Adjustable smoothing algorithms with precision control from 0.1 to 10.0"
+        },
+        "visualization": {
+          "title": "Interactive Charts",
+          "description": "Real-time curve visualization with Recharts for before/after comparison"
+        },
+        "export": {
+          "title": "File Export",
+          "description": "Download corrected CGATS files ready for import back into your RIP software"
+        },
+        "multilang": {
+          "title": "Multi-language",
+          "description": "Full support for English and Russian languages with easy switching"
+        },
+        "realtime": {
+          "title": "Real-time Processing",
+          "description": "Instant preview of smoothing results as you adjust parameters"
+        }
+      },
+      "usage": {
+        "title": "How to Use",
+        "step1": "Upload your CGATS file exported from Onyx Graphics or similar RIP software (.txt or .cgats format)",
+        "step2": "Review the original curve data in the interactive visualization chart",
+        "step3": "Adjust the smoothness level using the slider until you achieve the desired curve quality",
+        "step4": "Download the processed CGATS file and import it back into your RIP software for printing"
+      },
+      "techStack": {
+        "title": "Technology Stack",
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "deployment": "Deployment"
+      },
+      "architecture": {
+        "title": "System Architecture"
+      },
+      "footer": {
+        "title": "Ready to Smooth Your Curves?",
+        "description": "Get started by uploading your first CGATS file"
+      }
     }
   },
   "ru": {
     "title": "Сглаживатель CGATS кривых",
     "subtitle": "Профессиональное сглаживание кривых для линеаризации цветовых профилей плоттеров",
+    "actions": {
+      "reset": "Сбросить"
+    },
+    "hero": {
+      "eyebrow": "Платформа для управления цветом",
+      "title": "Сделайте кривые идеально гладкими",
+      "description": "Профессиональное сглаживание CGATS-кривых для RIP-систем. Убирайте шумы измерений, оптимизируйте градиенты и добивайтесь эталонного качества печати за секунды.",
+      "ctaPrimary": "Начать работу",
+      "ctaSecondary": "Описание",
+      "highlights": {
+        "title": "Почему именно мы",
+        "algorithm": {
+          "title": "Продвинутые алгоритмы",
+          "description": "Интеллектуальное сглаживание с сохранением формы кривых"
+        },
+        "quality": {
+          "title": "Профессиональное качество",
+          "description": "Результат уровня Curve 3 и выше"
+        },
+        "analysis": {
+          "title": "Аналитика в реальном времени",
+          "description": "Мгновенная визуализация улучшений"
+        },
+        "delivery": {
+          "title": "Быстрая выгрузка",
+          "description": "Скачивание готовых файлов за секунды"
+        }
+      },
+      "metrics": {
+        "curves": {
+          "label": "Точек данных",
+          "description": "в каждом CGATS"
+        },
+        "speed": {
+          "label": "Скорость",
+          "description": "мгновенная обработка"
+        },
+        "formats": {
+          "label": "Форматы",
+          "description": ".txt и .cgats"
+        }
+      }
+    },
     "uploadSection": {
       "title": "Загрузить CGATS файл",
       "description": "Выберите CGATS файл, экспортированный из Onyx Graphics",
@@ -99,6 +240,61 @@
       "uploaded": "Файл успешно загружен",
       "processed": "Файл успешно обработан",
       "smoothed": "Сглаживание успешно применено"
+    },
+    "about": {
+      "title": "Описание",
+      "description": {
+        "title": "Что такое CGATS Curve Smoother?",
+        "text1": "CGATS Curve Smoother — это профессиональное веб-приложение для специалистов по управлению цветом, работающих с линеаризацией цветовых профилей плоттеров. Оно обрабатывает CGATS-файлы (Committee for Graphic Arts Technologies Standards), экспортированные из Onyx Graphics и других RIP-систем, применяя интеллектуальные алгоритмы сглаживания.",
+        "text2": "Приложение устраняет шумы и выбросы измерений, сохраняя форму кривых. В результате получаются более плавные градиенты и точная цветопередача, сопоставимая с решениями уровня Curve 3."
+      },
+      "features": {
+        "title": "Ключевые возможности",
+        "parsing": {
+          "title": "Парсинг CGATS",
+          "description": "Продвинутый парсер форматов .txt и .cgats с поддержкой полного цветового пространства CMYK"
+        },
+        "smoothing": {
+          "title": "Умное сглаживание",
+          "description": "Регулируемые алгоритмы со степенью сглаживания от 0.1 до 10.0"
+        },
+        "visualization": {
+          "title": "Интерактивные графики",
+          "description": "Визуализация кривых до/после в реальном времени на базе Recharts"
+        },
+        "export": {
+          "title": "Экспорт файлов",
+          "description": "Скачивание скорректированных CGATS-файлов для обратного импорта в RIP-систему"
+        },
+        "multilang": {
+          "title": "Мультиязычность",
+          "description": "Полная поддержка английского и русского языков с быстрым переключением"
+        },
+        "realtime": {
+          "title": "Мгновенная обработка",
+          "description": "Моментальный предпросмотр результата при смене параметров"
+        }
+      },
+      "usage": {
+        "title": "Как пользоваться",
+        "step1": "Загрузите CGATS-файл из Onyx Graphics или другой RIP-системы (.txt или .cgats)",
+        "step2": "Изучите исходные данные кривых в интерактивном графике",
+        "step3": "Отрегулируйте уровень сглаживания с помощью ползунка, добившись нужного качества",
+        "step4": "Скачайте обработанный CGATS-файл и импортируйте его обратно в RIP"
+      },
+      "techStack": {
+        "title": "Технологический стек",
+        "frontend": "Фронтенд",
+        "backend": "Бэкенд",
+        "deployment": "Деплой"
+      },
+      "architecture": {
+        "title": "Архитектура системы"
+      },
+      "footer": {
+        "title": "Готовы сгладить кривые?",
+        "description": "Начните с загрузки первого CGATS-файла"
+      }
     }
   }
 }

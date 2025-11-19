@@ -1,6 +1,7 @@
 from fastapi import FastAPI, File, UploadFile, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
+from pydantic import BaseModel
 import os
 import uuid
 from typing import Dict, List, Optional
@@ -9,6 +10,11 @@ import json
 from parser import parse_cgats
 from smoothing import smooth_curves
 from writer import write_cgats
+
+
+class SmoothRequest(BaseModel):
+    session_id: str
+    smoothness: float = 1.0
 
 app = FastAPI(title="CGATS Curve Smoother API", version="1.0.0")
 
@@ -70,8 +76,11 @@ async def upload_file(file: UploadFile = File(...)):
         raise HTTPException(status_code=500, detail=f"Error parsing CGATS file: {str(e)}")
 
 @app.post("/smooth")
-async def smooth_data(session_id: str, smoothness: float = 1.0):
+async def smooth_data(request: SmoothRequest):
     """Apply smoothing to uploaded data"""
+    session_id = request.session_id
+    smoothness = request.smoothness
+    
     if session_id not in processed_files:
         raise HTTPException(status_code=404, detail="Session not found")
     
