@@ -1,0 +1,104 @@
+{
+  "en": {
+    "title": "CGATS Curve Smoother",
+    "subtitle": "Professional curve smoothing for plotter color profile linearization",
+    "uploadSection": {
+      "title": "Upload CGATS File",
+      "description": "Select a CGATS file exported from Onyx Graphics",
+      "selectFile": "Select File",
+      "dragDrop": "Drag and drop your CGATS file here, or click to select",
+      "supportedFormats": "Supported formats: .txt, .cgats",
+      "uploading": "Uploading...",
+      "processing": "Processing file..."
+    },
+    "smoothingSection": {
+      "title": "Smoothing Parameters",
+      "smoothness": "Smoothness Level",
+      "smoothnessDescription": "Adjust the smoothness level (0.1 = detailed, 10.0 = very smooth)",
+      "applySmoothing": "Apply Smoothing",
+      "applying": "Applying smoothing..."
+    },
+    "visualizationSection": {
+      "title": "Curve Visualization",
+      "originalCurves": "Original Curves",
+      "smoothedCurves": "Smoothed Curves",
+      "comparison": "Before/After Comparison"
+    },
+    "dataTable": {
+      "title": "Data Preview",
+      "originalData": "Original Data",
+      "smoothedData": "Smoothed Data",
+      "differences": "Differences",
+      "sampleId": "Sample ID",
+      "changes": "Changes Made"
+    },
+    "downloadSection": {
+      "title": "Download Results",
+      "downloadFile": "Download Smoothed File",
+      "fileReady": "Your smoothed CGATS file is ready for download"
+    },
+    "errors": {
+      "uploadFailed": "Failed to upload file",
+      "processingFailed": "Failed to process file",
+      "smoothingFailed": "Failed to apply smoothing",
+      "invalidFormat": "Invalid file format. Please upload a .txt or .cgats file"
+    },
+    "status": {
+      "ready": "Ready",
+      "uploaded": "File uploaded successfully",
+      "processed": "File processed successfully",
+      "smoothed": "Smoothing applied successfully"
+    }
+  },
+  "ru": {
+    "title": "Сглаживатель CGATS кривых",
+    "subtitle": "Профессиональное сглаживание кривых для линеаризации цветовых профилей плоттеров",
+    "uploadSection": {
+      "title": "Загрузить CGATS файл",
+      "description": "Выберите CGATS файл, экспортированный из Onyx Graphics",
+      "selectFile": "Выбрать файл",
+      "dragDrop": "Перетащите CGATS файл сюда, или нажмите для выбора",
+      "supportedFormats": "Поддерживаемые форматы: .txt, .cgats",
+      "uploading": "Загрузка...",
+      "processing": "Обработка файла..."
+    },
+    "smoothingSection": {
+      "title": "Параметры сглаживания",
+      "smoothness": "Уровень сглаживания",
+      "smoothnessDescription": "Настройте уровень сглаживания (0.1 = детально, 10.0 = очень гладко)",
+      "applySmoothing": "Применить сглаживание",
+      "applying": "Применение сглаживания..."
+    },
+    "visualizationSection": {
+      "title": "Визуализация кривых",
+      "originalCurves": "Исходные кривые",
+      "smoothedCurves": "Сглаженные кривые",
+      "comparison": "Сравнение до/после"
+    },
+    "dataTable": {
+      "title": "Предпросмотр данных",
+      "originalData": "Исходные данные",
+      "smoothedData": "Сглаженные данные",
+      "differences": "Различия",
+      "sampleId": "ID образца",
+      "changes": "Внесенные изменения"
+    },
+    "downloadSection": {
+      "title": "Скачать результаты",
+      "downloadFile": "Скачать сглаженный файл",
+      "fileReady": "Ваш сглаженный CGATS файл готов для скачивания"
+    },
+    "errors": {
+      "uploadFailed": "Не удалось загрузить файл",
+      "processingFailed": "Не удалось обработать файл",
+      "smoothingFailed": "Не удалось применить сглаживание",
+      "invalidFormat": "Неверный формат файла. Пожалуйста, загрузите .txt или .cgats файл"
+    },
+    "status": {
+      "ready": "Готов",
+      "uploaded": "Файл успешно загружен",
+      "processed": "Файл успешно обработан",
+      "smoothed": "Сглаживание успешно применено"
+    }
+  }
+}
